@@ -1,0 +1,9 @@
+model,split,train_time_s,MAE,RMSE,R2
+Persistence,val,0.0,9.37,20.62,0.9037
+Persistence,test,0.0,10.73,20.43,0.9373
+LinearRegression,val,0.03,9.98,20.09,0.9086
+LinearRegression,test,0.03,10.93,19.73,0.9415
+RandomForest,val,2.32,9.14,19.29,0.9158
+RandomForest,test,2.32,10.6,20.16,0.939
+XGBoost,val,0.37,9.2,19.15,0.9169
+XGBoost,test,0.37,10.54,20.2,0.9387

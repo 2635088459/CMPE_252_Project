@@ -1,0 +1,11 @@
+# Environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Raw and processed data (download again from UCI)
+data/raw/
+data/processed/
+
+# Large result files
+results/*.pkl
