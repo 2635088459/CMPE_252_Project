@@ -1,0 +1,9 @@
+model,split,train_time_s,MAE,RMSE,R2,setup,n_features
+LSTM,val,15.71,9.5,19.84,0.9109,pm25_history,4
+LSTM,test,15.71,11.05,20.74,0.9354,pm25_history,4
+LSTM,val,16.13,9.2,19.01,0.9182,history+weather,11
+LSTM,test,16.13,10.67,19.43,0.9433,history+weather,11
+LSTM,val,14.71,9.6,19.37,0.9151,history+pollutants,9
+LSTM,test,14.71,11.46,21.18,0.9326,history+pollutants,9
+LSTM,val,27.24,8.93,18.24,0.9247,all,16
+LSTM,test,27.24,10.64,19.71,0.9416,all,16

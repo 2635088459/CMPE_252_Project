@@ -1,0 +1,7 @@
+model,split,train_time_s,MAE,RMSE,R2,setup,n_features,best_epoch
+LSTM,val,39.04,8.93,18.24,0.9247,1h,16,23
+LSTM,test,39.04,10.64,19.71,0.9416,1h,16,23
+LSTM,val,8.52,22.96,39.73,0.643,6h,16,7
+LSTM,test,8.52,29.86,52.31,0.5881,6h,16,7
+LSTM,val,7.2,38.92,60.59,0.1646,24h,16,2
+LSTM,test,7.2,49.18,75.01,0.1581,24h,16,2
