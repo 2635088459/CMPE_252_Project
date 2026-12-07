@@ -1,0 +1,10 @@
+,1h,6h,24h
+best: XGBoost,1,9,7
+best: RandomForest,4,2,1
+best: LSTM,6,1,4
+best: other,1,0,0
+LSTM beats XGBoost,7,1,4
+LSTM - XGBoost MAE (median),-0.12,1.4,0.12
+LSTM worse than persistence,4,4,0
+XGBoost % better than persistence (median),1.1,8.3,14.4
+LSTM % better than persistence (median),3.8,4.7,14.0
